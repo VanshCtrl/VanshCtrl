@@ -18,7 +18,6 @@ Curious about how things work behind the screen since day one. I enjoy learning 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 ---
-
 ### 📊 GitHub Activity
 
-![Vansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=VanshCtrl&show_icons=true&theme=default)
+![Vansh's GitHub Stats](https://github-stats-extended.vercel.app/api?username=VanshCtrl&show_icons=true&theme=default)
