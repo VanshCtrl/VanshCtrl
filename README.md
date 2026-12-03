@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there, I'm Vansh 👋
 
-<!--
-**VanshCtrl/VanshCtrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curious about how things work behind the screen since day one. I enjoy learning core programming concepts and building practical tools to bring ideas to life.
 
-Here are some ideas to get you started:
+- 🔭 **Currently building:** Real-world Python automation scripts and web utilities.
+- 🌱 **Currently learning:** OOPs And Java Script..
+- 💬 **Ask me about:** Python, HTML/CSS, and problem-solving
+- 📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/Vansh Shinde).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Activity
+
+![Vansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=VanshCtrl&show_icons=true&theme=default)
